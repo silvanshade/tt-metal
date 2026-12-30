@@ -151,7 +151,7 @@ omegaconf==2.3.0
 onnxruntime==1.18.0
 openai-whisper==20231117
 protobuf==5.29.6
-pyarrow==23.0.1
+pyarrow==26.0.1
 pyworld==0.3.4
 rich==13.7.1
 soundfile==0.12.1
